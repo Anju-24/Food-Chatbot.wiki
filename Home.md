@@ -14,3 +14,13 @@ NPM – or "Node Package Manager" – is the default package manager for JavaScr
 NPM consists of two main parts:
 * a CLI (command-line interface) tool for publishing and downloading packages, and
 * an online repository that hosts JavaScript packages
+
+### **package.json**
+Every project in JavaScript – whether it's Node.js or a browser application – can be scoped as an npm package with its own package information and its **package.json** job to describe the project.
+
+package.json will be generated when npm init is run to initialise a JavaScript/Node.js project, with these basic metadata provided by developers:
+
+* name: the name of your JavaScript library/project
+* version: the version of your project. Often times, for application development, this field is often neglected as there's no apparent need for versioning opensource libraies. But still, it can come handy as a source of the deployment's version.
+* description: the project's description
+* license: the project's license
